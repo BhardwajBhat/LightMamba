@@ -1,0 +1,1 @@
+{"name":"sbt","version":"1.8.0","bspVersion":"2.1.0-M1","languages":["scala"],"argv":["C:\\msys64\\sdkman\\candidates\\java\\current/bin/java","-Xms100m","-Xmx100m","-classpath","C:\\msys64\\sdkman\\candidates\\sbt\\current\\bin\\sbt-launch.jar","-Dsbt.script=C:/msys64/sdkman/candidates/sbt/current/bin/sbt","xsbt.boot.Boot","-bsp"]}
